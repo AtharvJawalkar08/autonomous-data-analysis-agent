@@ -61,17 +61,14 @@ Roughly 4 in 5 steps produced working, correct code without any human interventi
 
 **Where it works well:** The most common failure mode by far was a missing import (e.g. `NameError: name 'sns' is not defined`). The LLM would write seaborn/matplotlib code but forget the import line. This class of error was almost always fixed within a single retry, since it is a small, unambiguous, mechanical fix.
 
-**Where it makes partial progress but does not converge:** In a step asking for an ANOVA-style statistical test, the agent cycled through three genuinely different bugs across its retry budget: a `patsy` formula evaluation error, then a `melt()` column mismatch introduced by its own fix, then a `ValueError` about the regression target having multiple columns. Each fix was a reasonable response to the immediately preceding error, but the agent never had enough retries to reach fully correct code. This shows self-correction as an imperfect, incremental search process rather than a guaranteed convergence.
-
-**Where it is structurally blind:** Missing Python packages (`ModuleNotFoundError` for statsmodels, later scikit-learn) could not be fixed by the retry loop at all. The agent kept trying different import syntaxes across every attempt, never recognizing that the real problem was outside its control. Self-correction can fix logic and syntax, but it has no mechanism to install a missing dependency. A natural extension would be a pre-flight check that detects `ModuleNotFoundError` specifically and attempts a `pip install` before burning a retry attempt on it.
+**Where it makes partial progress but does not converge:** In a step combining a chi-squared test with an ANOVA across features, the agent hit `AttributeError: 'DataFrame' object has no attribute 'append'` — a pandas deprecation (`.append()` was removed in pandas 2.x in favor of `pd.concat`). It retried the *same* broken `.append()` call twice more with minor unrelated tweaks (adding `ignore_index=True`, then `.reset_index()`) before finally switching to `pd.concat` on the 4th attempt — but by then it had dropped the helper function definitions out of scope, producing a `NameError` and exhausting its retry budget. This shows self-correction as an imperfect, incremental search process: the model recognized *something* needed to change on each retry, but didn't always diagnose the actual root cause, and a fix for one line sometimes broke something else it had already gotten right.
 
 **A subtler failure mode:** In one case, a fix introduced a `NameError` on a variable (`output`) that never existed in the actual code. The model appeared to reference a variable name from an earlier, unrelated part of its own reasoning rather than grounding its fix in the actual traceback and available scope. This illustrates a local 8B model's occasional context-tracking weakness compared to what a larger API-based model might do more reliably.
 
 ## Known Limitations
 
 - Ollama must be running before the pipeline starts (`ollama serve`, or confirm the background service is active). The agent includes a pre-flight health check that fails fast with a clear message rather than a raw connection error.
-- Self-correction is dependency-blind, as described above.
-- Retry cap is fixed at 3. Some genuinely fixable bugs (like the multi-step ANOVA case) may need more attempts than the cap allows; this is a tunable tradeoff between cost/time and success rate.
+- Retry cap is fixed at 3. Some genuinely fixable bugs (like the chi-squared/ANOVA case above) may need more attempts than the cap allows; this is a tunable tradeoff between cost/time and success rate.
 - Local 8B model reasoning is not always self-consistent. Occasional hallucinated variable names or logically redundant plan steps were observed. An API-based model would likely reduce this, at the cost of local-only operation.
 
 ## Project Structure

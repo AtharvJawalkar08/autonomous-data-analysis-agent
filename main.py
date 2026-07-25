@@ -1,4 +1,4 @@
-﻿import sys
+import sys
 import os
 from agent.orchestrator import run_full_analysis
 from agent.report_generator import generate_report

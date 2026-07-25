@@ -1,0 +1,458 @@
+[
+    {
+        "label": "subprocess",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "subprocess",
+        "description": "subprocess",
+        "detail": "subprocess",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "tempfile",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tempfile",
+        "description": "tempfile",
+        "detail": "tempfile",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "matplotlib",
+        "description": "matplotlib",
+        "detail": "matplotlib",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib.pyplot",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "matplotlib.pyplot",
+        "description": "matplotlib.pyplot",
+        "detail": "matplotlib.pyplot",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "load_dotenv",
+        "importPath": "dotenv",
+        "description": "dotenv",
+        "isExtraImport": true,
+        "detail": "dotenv",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "ollama",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "ollama",
+        "description": "ollama",
+        "detail": "ollama",
+        "documentation": {}
+    },
+    {
+        "label": "glob",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "glob",
+        "description": "glob",
+        "detail": "glob",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "profile_csv",
+        "importPath": "agent.tools.profiler",
+        "description": "agent.tools.profiler",
+        "isExtraImport": true,
+        "detail": "agent.tools.profiler",
+        "documentation": {}
+    },
+    {
+        "label": "profile_to_prompt_string",
+        "importPath": "agent.tools.profiler",
+        "description": "agent.tools.profiler",
+        "isExtraImport": true,
+        "detail": "agent.tools.profiler",
+        "documentation": {}
+    },
+    {
+        "label": "profile_csv",
+        "importPath": "agent.tools.profiler",
+        "description": "agent.tools.profiler",
+        "isExtraImport": true,
+        "detail": "agent.tools.profiler",
+        "documentation": {}
+    },
+    {
+        "label": "profile_to_prompt_string",
+        "importPath": "agent.tools.profiler",
+        "description": "agent.tools.profiler",
+        "isExtraImport": true,
+        "detail": "agent.tools.profiler",
+        "documentation": {}
+    },
+    {
+        "label": "profile_csv",
+        "importPath": "agent.tools.profiler",
+        "description": "agent.tools.profiler",
+        "isExtraImport": true,
+        "detail": "agent.tools.profiler",
+        "documentation": {}
+    },
+    {
+        "label": "profile_to_prompt_string",
+        "importPath": "agent.tools.profiler",
+        "description": "agent.tools.profiler",
+        "isExtraImport": true,
+        "detail": "agent.tools.profiler",
+        "documentation": {}
+    },
+    {
+        "label": "execute_code",
+        "importPath": "agent.tools.executor",
+        "description": "agent.tools.executor",
+        "isExtraImport": true,
+        "detail": "agent.tools.executor",
+        "documentation": {}
+    },
+    {
+        "label": "execute_code",
+        "importPath": "agent.tools.executor",
+        "description": "agent.tools.executor",
+        "isExtraImport": true,
+        "detail": "agent.tools.executor",
+        "documentation": {}
+    },
+    {
+        "label": "generate_code",
+        "importPath": "agent.coder",
+        "description": "agent.coder",
+        "isExtraImport": true,
+        "detail": "agent.coder",
+        "documentation": {}
+    },
+    {
+        "label": "fix_code",
+        "importPath": "agent.coder",
+        "description": "agent.coder",
+        "isExtraImport": true,
+        "detail": "agent.coder",
+        "documentation": {}
+    },
+    {
+        "label": "generate_code",
+        "importPath": "agent.coder",
+        "description": "agent.coder",
+        "isExtraImport": true,
+        "detail": "agent.coder",
+        "documentation": {}
+    },
+    {
+        "label": "generate_plan",
+        "importPath": "agent.planner",
+        "description": "agent.planner",
+        "isExtraImport": true,
+        "detail": "agent.planner",
+        "documentation": {}
+    },
+    {
+        "label": "generate_plan",
+        "importPath": "agent.planner",
+        "description": "agent.planner",
+        "isExtraImport": true,
+        "detail": "agent.planner",
+        "documentation": {}
+    },
+    {
+        "label": "run_full_analysis",
+        "importPath": "agent.orchestrator",
+        "description": "agent.orchestrator",
+        "isExtraImport": true,
+        "detail": "agent.orchestrator",
+        "documentation": {}
+    },
+    {
+        "label": "generate_report",
+        "importPath": "agent.report_generator",
+        "description": "agent.report_generator",
+        "isExtraImport": true,
+        "detail": "agent.report_generator",
+        "documentation": {}
+    },
+    {
+        "label": "check_ollama_running",
+        "importPath": "agent.tools.health_check",
+        "description": "agent.tools.health_check",
+        "isExtraImport": true,
+        "detail": "agent.tools.health_check",
+        "documentation": {}
+    },
+    {
+        "label": "execute_code",
+        "kind": 2,
+        "importPath": "agent.tools.executor",
+        "description": "agent.tools.executor",
+        "peekOfCode": "def execute_code(code: str, csv_path: str, timeout: int = 15) -> dict:\n    \"\"\"\n    Executes a block of pandas code in a restricted subprocess.\n    The code has access to a pre-loaded DataFrame `df` and can print results.\n    Returns dict with success flag, stdout, stderr, and the code that was run.\n    \"\"\"\n    wrapper = f\"\"\"\nimport pandas as pd\nimport matplotlib\nmatplotlib.use('Agg')",
+        "detail": "agent.tools.executor",
+        "documentation": {}
+    },
+    {
+        "label": "df",
+        "kind": 5,
+        "importPath": "agent.tools.executor",
+        "description": "agent.tools.executor",
+        "peekOfCode": "df = pd.read_csv(r\"{csv_path}\")\n{code}\n\"\"\"\n    with tempfile.NamedTemporaryFile(mode=\"w\", suffix=\".py\", delete=False, encoding=\"utf-8\") as f:\n        f.write(wrapper)\n        temp_path = f.name\n    try:\n        result = subprocess.run(\n            [sys.executable, temp_path],\n            capture_output=True,",
+        "detail": "agent.tools.executor",
+        "documentation": {}
+    },
+    {
+        "label": "check_ollama_running",
+        "kind": 2,
+        "importPath": "agent.tools.health_check",
+        "description": "agent.tools.health_check",
+        "peekOfCode": "def check_ollama_running() -> bool:\n    try:\n        response = requests.get(OLLAMA_HOST, timeout=3)\n        return response.status_code == 200\n    except requests.exceptions.RequestException:\n        return False\nif __name__ == \"__main__\":\n    if check_ollama_running():\n        print(\"✅ Ollama is running.\")\n    else:",
+        "detail": "agent.tools.health_check",
+        "documentation": {}
+    },
+    {
+        "label": "OLLAMA_HOST",
+        "kind": 5,
+        "importPath": "agent.tools.health_check",
+        "description": "agent.tools.health_check",
+        "peekOfCode": "OLLAMA_HOST = os.getenv(\"OLLAMA_HOST\", \"http://localhost:11434\")\ndef check_ollama_running() -> bool:\n    try:\n        response = requests.get(OLLAMA_HOST, timeout=3)\n        return response.status_code == 200\n    except requests.exceptions.RequestException:\n        return False\nif __name__ == \"__main__\":\n    if check_ollama_running():\n        print(\"✅ Ollama is running.\")",
+        "detail": "agent.tools.health_check",
+        "documentation": {}
+    },
+    {
+        "label": "profile_csv",
+        "kind": 2,
+        "importPath": "agent.tools.profiler",
+        "description": "agent.tools.profiler",
+        "peekOfCode": "def profile_csv(filepath: str, sample_rows: int = 5) -> dict:\n    \"\"\"\n    Generates a structured profile of a CSV file for LLM grounding.\n    Returns a dict with shape, dtypes, nulls, sample data, and basic stats.\n    \"\"\"\n    df = pd.read_csv(filepath)\n    profile = {\n        \"filepath\": filepath,\n        \"shape\": {\"rows\": df.shape[0], \"columns\": df.shape[1]},\n        \"columns\": list(df.columns),",
+        "detail": "agent.tools.profiler",
+        "documentation": {}
+    },
+    {
+        "label": "profile_to_prompt_string",
+        "kind": 2,
+        "importPath": "agent.tools.profiler",
+        "description": "agent.tools.profiler",
+        "peekOfCode": "def profile_to_prompt_string(profile: dict) -> str:\n    \"\"\"\n    Converts the profile dict into a readable string block for LLM context.\n    \"\"\"\n    lines = []\n    lines.append(f\"Dataset: {profile['filepath']}\")\n    lines.append(f\"Shape: {profile['shape']['rows']} rows x {profile['shape']['columns']} columns\")\n    lines.append(f\"Columns: {', '.join(profile['columns'])}\")\n    lines.append(\"\\nColumn types:\")\n    for col, dtype in profile[\"dtypes\"].items():",
+        "detail": "agent.tools.profiler",
+        "documentation": {}
+    },
+    {
+        "label": "generate_code",
+        "kind": 2,
+        "importPath": "agent.coder",
+        "description": "agent.coder",
+        "peekOfCode": "def generate_code(step: dict, profile_text: str, previous_outputs: str = \"\") -> str:\n    chart_path = f\"reports/step_{step['step_number']}_chart.png\"\n    user_prompt = f\"\"\"Dataset profile:\n{profile_text}\nPrevious step outputs so far:\n{previous_outputs if previous_outputs else \"(none yet)\"}\nCurrent step to implement:\nStep {step['step_number']}: {step['description']}\nType: {step['type']}\nExpected output: {step['expected_output']}",
+        "detail": "agent.coder",
+        "documentation": {}
+    },
+    {
+        "label": "fix_code",
+        "kind": 2,
+        "importPath": "agent.coder",
+        "description": "agent.coder",
+        "peekOfCode": "def fix_code(broken_code: str, error_message: str, profile_text: str) -> str:\n    user_prompt = f\"\"\"Dataset profile:\n{profile_text}\nThis code failed:\n{broken_code}\nError traceback:\n{error_message}\nFix the code.\"\"\"\n    response = ollama.chat(\n        model=MODEL,",
+        "detail": "agent.coder",
+        "documentation": {}
+    },
+    {
+        "label": "MODEL",
+        "kind": 5,
+        "importPath": "agent.coder",
+        "description": "agent.coder",
+        "peekOfCode": "MODEL = os.getenv(\"OLLAMA_MODEL\", \"llama3.1:8b\")\nCODER_SYSTEM_PROMPT = \"\"\"You are a Python data analysis code generator. Given a dataset profile, an analysis plan step, and results from previous steps, write pandas code to accomplish this ONE step.\nRules:\n- Assume a DataFrame `df` is already loaded — do NOT reload the CSV.\n- Only use pandas, numpy, matplotlib.pyplot (as plt), and seaborn (as sns) if needed.\n- If the step produces a visualization, save it with plt.savefig('{chart_path}') instead of plt.show().\n- Print any numeric/text results so they appear in stdout.\n- Return ONLY the Python code. No explanations, no markdown fences, no comments about what you're doing.\n\"\"\"\ndef generate_code(step: dict, profile_text: str, previous_outputs: str = \"\") -> str:",
+        "detail": "agent.coder",
+        "documentation": {}
+    },
+    {
+        "label": "CODER_SYSTEM_PROMPT",
+        "kind": 5,
+        "importPath": "agent.coder",
+        "description": "agent.coder",
+        "peekOfCode": "CODER_SYSTEM_PROMPT = \"\"\"You are a Python data analysis code generator. Given a dataset profile, an analysis plan step, and results from previous steps, write pandas code to accomplish this ONE step.\nRules:\n- Assume a DataFrame `df` is already loaded — do NOT reload the CSV.\n- Only use pandas, numpy, matplotlib.pyplot (as plt), and seaborn (as sns) if needed.\n- If the step produces a visualization, save it with plt.savefig('{chart_path}') instead of plt.show().\n- Print any numeric/text results so they appear in stdout.\n- Return ONLY the Python code. No explanations, no markdown fences, no comments about what you're doing.\n\"\"\"\ndef generate_code(step: dict, profile_text: str, previous_outputs: str = \"\") -> str:\n    chart_path = f\"reports/step_{step['step_number']}_chart.png\"",
+        "detail": "agent.coder",
+        "documentation": {}
+    },
+    {
+        "label": "FIXER_SYSTEM_PROMPT",
+        "kind": 5,
+        "importPath": "agent.coder",
+        "description": "agent.coder",
+        "peekOfCode": "FIXER_SYSTEM_PROMPT = \"\"\"You are a Python debugging assistant. You are given a pandas code block that failed, along with the error traceback. Fix the code so it runs successfully.\nRules:\n- Assume a DataFrame `df` is already loaded — do NOT reload the CSV.\n- If the code saves a chart, keep using the same file path already present in the code — do not change it.\n- Return ONLY the corrected Python code. No explanations, no markdown fences.\n- Keep the same intent as the original code, just fix the bug.\n\"\"\"\ndef fix_code(broken_code: str, error_message: str, profile_text: str) -> str:\n    user_prompt = f\"\"\"Dataset profile:\n{profile_text}",
+        "detail": "agent.coder",
+        "documentation": {}
+    },
+    {
+        "label": "aggregate_metrics",
+        "kind": 2,
+        "importPath": "agent.metrics",
+        "description": "agent.metrics",
+        "peekOfCode": "def aggregate_metrics(logs_dir: str = \"reports\", pattern: str = \"run_log*.json\"):\n    log_files = glob.glob(os.path.join(logs_dir, pattern))\n    if not log_files:\n        print(f\"No run logs found matching {pattern} in {logs_dir}\")\n        return\n    total_steps = 0\n    first_try_successes = 0\n    self_corrected_successes = 0\n    max_retry_failures = 0\n    total_attempts = 0",
+        "detail": "agent.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "run_full_analysis",
+        "kind": 2,
+        "importPath": "agent.orchestrator",
+        "description": "agent.orchestrator",
+        "peekOfCode": "def run_full_analysis(csv_path: str, question: str, log_path: str = None):\n    if log_path is None:\n        timestamp = datetime.now().strftime(\"%Y%m%d_%H%M%S\")\n        log_path = f\"reports/run_log_{timestamp}.json\"\n    profile = profile_csv(csv_path)\n    profile_text = profile_to_prompt_string(profile)\n    plan = generate_plan(csv_path, question)\n    print(\"=== PLAN ===\")\n    print(json.dumps(plan, indent=2))\n    run_log = {",
+        "detail": "agent.orchestrator",
+        "documentation": {}
+    },
+    {
+        "label": "MAX_RETRIES",
+        "kind": 5,
+        "importPath": "agent.orchestrator",
+        "description": "agent.orchestrator",
+        "peekOfCode": "MAX_RETRIES = int(os.getenv(\"MAX_SELF_CORRECTION_RETRIES\", 3))\ndef run_full_analysis(csv_path: str, question: str, log_path: str = None):\n    if log_path is None:\n        timestamp = datetime.now().strftime(\"%Y%m%d_%H%M%S\")\n        log_path = f\"reports/run_log_{timestamp}.json\"\n    profile = profile_csv(csv_path)\n    profile_text = profile_to_prompt_string(profile)\n    plan = generate_plan(csv_path, question)\n    print(\"=== PLAN ===\")\n    print(json.dumps(plan, indent=2))",
+        "detail": "agent.orchestrator",
+        "documentation": {}
+    },
+    {
+        "label": "generate_plan",
+        "kind": 2,
+        "importPath": "agent.planner",
+        "description": "agent.planner",
+        "peekOfCode": "def generate_plan(csv_path: str, user_question: str) -> dict:\n    profile = profile_csv(csv_path)\n    profile_text = profile_to_prompt_string(profile)\n    user_prompt = f\"\"\"Dataset profile:\n{profile_text}\nUser question: {user_question}\nProduce the analysis plan as JSON.\"\"\"\n    response = ollama.chat(\n        model=MODEL,\n        messages=[",
+        "detail": "agent.planner",
+        "documentation": {}
+    },
+    {
+        "label": "MODEL",
+        "kind": 5,
+        "importPath": "agent.planner",
+        "description": "agent.planner",
+        "peekOfCode": "MODEL = os.getenv(\"OLLAMA_MODEL\", \"llama3.1:8b\")\nPLANNING_SYSTEM_PROMPT = \"\"\"You are a data analysis planning agent. Given a dataset profile and a user question, produce a step-by-step analysis plan.\nReturn ONLY valid JSON in this exact structure, no other text:\n{\n  \"goal\": \"<restate the user's question in one sentence>\",\n  \"steps\": [\n    {\n      \"step_number\": 1,\n      \"description\": \"<what this step does>\",\n      \"type\": \"<one of: filter, aggregate, transform, visualize, statistical_test>\",",
+        "detail": "agent.planner",
+        "documentation": {}
+    },
+    {
+        "label": "PLANNING_SYSTEM_PROMPT",
+        "kind": 5,
+        "importPath": "agent.planner",
+        "description": "agent.planner",
+        "peekOfCode": "PLANNING_SYSTEM_PROMPT = \"\"\"You are a data analysis planning agent. Given a dataset profile and a user question, produce a step-by-step analysis plan.\nReturn ONLY valid JSON in this exact structure, no other text:\n{\n  \"goal\": \"<restate the user's question in one sentence>\",\n  \"steps\": [\n    {\n      \"step_number\": 1,\n      \"description\": \"<what this step does>\",\n      \"type\": \"<one of: filter, aggregate, transform, visualize, statistical_test>\",\n      \"expected_output\": \"<what this step should produce>\"",
+        "detail": "agent.planner",
+        "documentation": {}
+    },
+    {
+        "label": "generate_report",
+        "kind": 2,
+        "importPath": "agent.report_generator",
+        "description": "agent.report_generator",
+        "peekOfCode": "def generate_report(log_path: str = \"reports/run_log.json\", output_path: str = \"reports/analysis_report.md\"):\n    with open(log_path, \"r\") as f:\n        run_log = json.load(f)\n    lines = []\n    lines.append(f\"# Data Analysis Report\")\n    lines.append(f\"\\n**Generated:** {run_log['timestamp']}\")\n    lines.append(f\"**Dataset:** `{run_log['csv_path']}`\")\n    lines.append(f\"**Question:** {run_log['question']}\")\n    lines.append(f\"\\n## Analysis Goal\")\n    lines.append(run_log[\"plan\"][\"goal\"])",
+        "detail": "agent.report_generator",
+        "documentation": {}
+    },
+    {
+        "label": "run_single_step_demo",
+        "kind": 2,
+        "importPath": "agent.run_step",
+        "description": "agent.run_step",
+        "peekOfCode": "def run_single_step_demo(csv_path: str, question: str):\n    plan = generate_plan(csv_path, question)\n    profile = profile_csv(csv_path)\n    profile_text = profile_to_prompt_string(profile)\n    print(\"=== PLAN ===\")\n    print(json.dumps(plan, indent=2))\n    first_step = plan[\"steps\"][0]\n    print(f\"\\n=== EXECUTING STEP 1: {first_step['description']} ===\")\n    code = generate_code(first_step, profile_text)\n    print(\"\\n--- Generated code ---\")",
+        "detail": "agent.run_step",
+        "documentation": {}
+    },
+    {
+        "label": "run_pipeline",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def run_pipeline(csv_path: str, question: str):\n    print(f\"\\n{'#'*70}\")\n    print(f\"# AUTONOMOUS DATA ANALYSIS AGENT\")\n    print(f\"# Dataset: {csv_path}\")\n    print(f\"# Question: {question}\")\n    print(f\"{'#'*70}\\n\")\n    if not os.path.exists(csv_path):\n        print(f\"ERROR: File not found: {csv_path}\")\n        sys.exit(1)\n    if not check_ollama_running():",
+        "detail": "main",
+        "documentation": {}
+    }
+]
